@@ -1,0 +1,6 @@
+{
+  "name": "Deni Book",
+  "description": "Simple offline shop credit ledger for small shopkeepers in English and Kiswahili.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
